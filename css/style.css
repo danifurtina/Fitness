@@ -573,7 +573,7 @@ footer p {
     border: none;
     padding: 12px 20px;
     cursor: pointer;
-    transition: 0.3;
+    transition: 0.3s;
 }
 
 .contact-section button:hover {
@@ -724,7 +724,7 @@ footer p {
     padding: 30px;
     background-color: #1c1c1c;
     border-radius: 8px;
-    transition: 0.3
+    transition: 0.3s;
 }
 
 .why-card:hover {
